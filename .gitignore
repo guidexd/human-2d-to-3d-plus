@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.blend
+*.blend1
+*.glb
+*.gltf
+*.png
+*.jpg
+*.jpeg
+*.exr
